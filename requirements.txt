@@ -1,0 +1,7 @@
+# Runtime dependencies
+# The core library uses only the Python standard library (re, json, csv, etc.)
+# No third-party packages are required to run main.py or src/.
+
+# Development / testing dependencies
+pytest>=7.4
+pytest-cov>=4.1
